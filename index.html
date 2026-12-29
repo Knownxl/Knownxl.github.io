@@ -4,99 +4,82 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Known Productions</title>
-<meta name="description" content="Known Productions. Student developer in New Zealand building with JavaScript, TypeScript, Discord bots and gaming tech.">
+<meta name="description" content="Knownxl. Student developer in New Zealand. JavaScript, TypeScript, Discord bots, gaming tech.">
 <style>
-  :root{
-    color-scheme:dark;
-    --bg:#0b0e13; --panel:#11161f; --line:#1f2733;
-    --text:#e8edf4; --muted:#94a3b5; --accent:#5eead4; --accent2:#7dd3fc;
-  }
+  :root{color-scheme:dark}
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
   body{
-    margin:0; background:
-      radial-gradient(900px 500px at 85% -10%, rgba(94,234,212,.10), transparent 60%),
-      radial-gradient(700px 420px at -10% 20%, rgba(125,211,252,.08), transparent 55%),
-      var(--bg);
-    color:var(--text); line-height:1.65;
-    font-family:ui-sans-system,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    margin:0;background:#101014;color:#e8e6e1;
+    font-family:Georgia,"Times New Roman",serif;
+    line-height:1.7;font-size:18px;
   }
-  main{max-width:880px;margin:0 auto;padding:4.5rem 1.5rem 3rem}
-  .kicker{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:var(--accent);margin:0 0 1rem;font-weight:600}
-  h1{font-size:clamp(2.6rem,7vw,4.2rem);line-height:1.02;margin:0;letter-spacing:-.02em}
-  h1 span{color:var(--accent)}
-  .lede{font-size:1.15rem;color:var(--muted);max-width:36rem;margin:1.25rem 0 0}
-  .meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.75rem 0 0}
-  .meta span{border:1px solid var(--line);border-radius:999px;padding:.25rem .8rem;font-size:.85rem;color:var(--muted);background:rgba(17,22,31,.7)}
-  h2{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:3.5rem 0 1rem;font-weight:600}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
-  .card{
-    background:linear-gradient(180deg,rgba(255,255,255,.025),transparent),var(--panel);
-    border:1px solid var(--line);border-radius:14px;padding:1.25rem;
-    transition:border-color .15s ease,transform .15s ease;
+  main{max-width:620px;margin:0 auto;padding:4rem 1.5rem 3rem}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  header{border-bottom:2px solid #e8e6e1;padding-bottom:1.5rem}
+  header p{margin:0;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:#9b978d}
+  h1{font-size:2.6rem;line-height:1.1;margin:.6rem 0 0;font-weight:normal}
+  .intro{margin:1.5rem 0 0}
+  h2{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#9b978d;font-weight:normal;margin:3rem 0 .5rem;
   }
-  .card:hover{border-color:#2c3a4d;transform:translateY(-2px)}
-  .card h3{margin:0 0 .4rem;font-size:1.05rem}
-  .card p{margin:0;color:var(--muted);font-size:.95rem}
-  .card a{color:var(--accent);text-decoration:none;font-weight:600}
-  .card a:hover{text-decoration:underline}
-  .tag{display:inline-block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);margin-bottom:.6rem;font-weight:600}
-  .stack{display:flex;flex-wrap:wrap;gap:.5rem}
-  .stack code{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.35rem .75rem;font-size:.9rem;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-  .links{display:flex;flex-wrap:wrap;gap:.75rem}
-  .links a{
-    color:var(--text);text-decoration:none;border:1px solid var(--line);
-    background:var(--panel);border-radius:10px;padding:.6rem 1.1rem;font-weight:600;font-size:.95rem;
-    transition:border-color .15s ease,color .15s ease;
+  ol{list-style:none;margin:0;padding:0;counter-reset:item}
+  ol li{
+    counter-increment:item;padding:1rem 0;
+    border-bottom:1px solid #2a2a30;
   }
-  .links a:hover{border-color:var(--accent);color:var(--accent)}
-  footer{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+  ol li::before{
+    content:counter(item,decimal-leading-zero);
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.8rem;color:#c8a24a;margin-right:1rem;
+  }
+  ol strong{font-weight:bold}
+  ol p{margin:.3rem 0 0 2.4rem;color:#c9c6bf;font-size:1rem}
+  a{color:#e8e6e1;text-decoration:underline;text-decoration-color:#c8a24a;text-underline-offset:3px}
+  a:hover{color:#c8a24a}
+  .stack{margin:0;color:#c9c6bf}
+  .links{margin:0;padding:0;list-style:none}
+  .links li{padding:.35rem 0;border-bottom:1px solid #2a2a30}
+  .links span{color:#9b978d;display:inline-block;width:6.5rem;font-size:.95rem}
+  footer{margin-top:3.5rem;color:#9b978d;font-size:.9rem}
+  footer p{margin:0}
 </style>
 </head>
 <body>
 <main>
-  <p class="kicker">Knownxl &middot; New Zealand</p>
-  <h1>Known<br>Productions<span>.</span></h1>
-  <p class="lede">Student developer building with JavaScript and TypeScript. Web apps, Discord bots, and gaming tech experiments that have to work on real hardware, not just on paper.</p>
-  <div class="meta">
-    <span>JavaScript / TypeScript</span><span>React</span><span>Discord bots</span><span>Gaming tech</span>
-  </div>
+  <header>
+    <p class="mono">Knownxl &mdash; New Zealand</p>
+    <h1>Known Productions</h1>
+  </header>
 
-  <h2>Projects</h2>
-  <div class="grid">
-    <div class="card">
-      <span class="tag">Experiment</span>
-      <h3>Blank</h3>
-      <p>An AI that starts knowing nothing and only learns what it's taught. No pretrained weights, no borrowed knowledge.</p>
-      <p style="margin-top:.75rem"><a href="https://blank.wirelesses.systems">blank.wirelesses.systems &rarr;</a></p>
-    </div>
-    <div class="card">
-      <span class="tag">Hardware testing</span>
-      <h3>PS5 FW 14.40 findings</h3>
-      <p>Homebrew payloads and jailbreak stack testing, logged from what actually happens on the console.</p>
-    </div>
-    <div class="card">
-      <span class="tag">Community</span>
-      <h3>Discord bots</h3>
-      <p>Bots and trackers for my own servers. Built to be used daily, not just demoed once.</p>
-    </div>
-  </div>
+  <p class="intro">I'm a student developer. I mostly write JavaScript and TypeScript, build Discord bots, and mess with gaming tech. If something only works on paper and not on the actual hardware, it doesn't count.</p>
+
+  <h2>Things I'm working on</h2>
+  <ol>
+    <li><strong>Blank</strong>
+      <p>An AI that starts knowing nothing and only learns what it's taught. No pretrained weights. <a href="https://blank.wirelesses.systems">blank.wirelesses.systems</a></p>
+    </li>
+    <li><strong>PS5 firmware 14.40</strong>
+      <p>Testing homebrew payloads and the jailbreak stack, writing down what actually works on my console.</p>
+    </li>
+    <li><strong>Discord bots</strong>
+      <p>Tools and trackers for my own servers. The boring kind that get used every day.</p>
+    </li>
+  </ol>
 
   <h2>Stack</h2>
-  <div class="stack">
-    <code>JavaScript</code><code>TypeScript</code><code>React</code><code>Tailwind CSS</code><code>HTML / CSS</code><code>Python</code><code>Lua</code>
-  </div>
+  <p class="stack">JavaScript, TypeScript, React, Tailwind CSS, HTML/CSS, Python, Lua.</p>
 
   <h2>Find me</h2>
-  <div class="links">
-    <a href="https://github.com/Knownxl">GitHub @Knownxl</a>
-    <a href="https://discord.gg/YWscj8UpsY">Discord</a>
-    <a href="mailto:knownkbusiness@gmail.com">Email</a>
-  </div>
+  <ul class="links">
+    <li><span>GitHub</span><a href="https://github.com/Knownxl">@Knownxl</a></li>
+    <li><span>Discord</span><a href="https://discord.gg/YWscj8UpsY">discord.gg/YWscj8UpsY</a></li>
+    <li><span>Email</span><a href="mailto:knownkbusiness@gmail.com">knownkbusiness@gmail.com</a></li>
+  </ul>
 
   <footer>
-    <span>Known Productions</span>
-    <span>One HTML file. No build step.</span>
+    <p>One HTML file, written by hand. No build step, no framework.</p>
   </footer>
 </main>
 </body>
