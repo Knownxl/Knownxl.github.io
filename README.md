@@ -1,6 +1,6 @@
-# knownproduction.me
+# knownxl.github.io
 
-Source for [knownproduction.me](https://knownproduction.me), the home page for **Known Productions**.
+Source for [knownxl.github.io](https://knownxl.github.io), the home page for **Known Productions**.
 
 Student developer in New Zealand. JavaScript, TypeScript, React, Discord bots, gaming tech, and small independent platforms.
 
@@ -15,7 +15,6 @@ Student developer in New Zealand. JavaScript, TypeScript, React, Discord bots, g
 ## This repo
 
 - `index.html` — the whole site. One static file, no build step.
-- `CNAME` — points GitHub Pages at knownproduction.me. Don't remove it.
 
 ## Run it locally
 
